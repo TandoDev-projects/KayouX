@@ -1,0 +1,4 @@
+googleads.g.doubleclick.net
+play.google.com
+stats.g.doubleclick.net
+www.googleadservices.com
